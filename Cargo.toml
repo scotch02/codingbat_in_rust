@@ -1,0 +1,10 @@
+[package]
+name = "codingbat_in_rust"
+version = "0.1.0"
+edition = "2024"
+authors = ["scotch02"]
+description = "A collection of solutions for CodingBat problems implemented in Rust."
+license = "MIT"
+repository = "https://github.com/scotch02/codingbat_in_rust"
+
+[dependencies]

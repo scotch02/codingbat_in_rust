@@ -1,0 +1,17 @@
+pub mod ap_1;
+pub mod array_1;
+pub mod array_2;
+pub mod array_3;
+pub mod functional_1;
+pub mod functional_2;
+pub mod logic_1;
+pub mod logic_2;
+pub mod map_1;
+pub mod map_2;
+pub mod recursion_1;
+pub mod recursion_2;
+pub mod string_1;
+pub mod string_2;
+pub mod string_3;
+pub mod warmup_1;
+pub mod warmup_2;

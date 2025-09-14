@@ -1,0 +1,17 @@
+pub mod alt_pairs;
+pub mod array123;
+pub mod array667;
+pub mod array_count9;
+pub mod array_front9;
+pub mod count_xx;
+pub mod double_x;
+pub mod front_times;
+pub mod has271;
+pub mod last2;
+pub mod no_triples;
+pub mod string_bits;
+pub mod string_match;
+pub mod string_splosion;
+pub mod string_times;
+pub mod string_x;
+pub mod string_yak;

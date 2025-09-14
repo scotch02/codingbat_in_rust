@@ -1,0 +1,11 @@
+pub mod count_triple;
+pub mod count_yz;
+pub mod equal_is_not;
+pub mod g_happy;
+pub mod max_block;
+pub mod mirror_ends;
+pub mod not_replace;
+pub mod same_ends;
+pub mod sum_digits;
+pub mod sum_numbers;
+pub mod without_string;
